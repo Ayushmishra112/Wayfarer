@@ -1,9 +1,9 @@
 # Wayfarer AI 🌍⚡
 
-> **An adaptive AI travel engine that replans your trip in real time based on weather, crowd density, budget, delays, and personal vibe.**
+> **A prototype AI travel planner that builds an itinerary around your budget and vibe, then shows how it would replan when plans are disrupted.**
 
 [![Built on Google Cloud](https://img.shields.io/badge/Google%20Cloud-Firebase-orange?logo=firebase)](https://firebase.google.com)
-[![AI Powered](https://img.shields.io/badge/AI-Gemini%202.0-blue?logo=google)](https://aistudio.google.com)
+[![AI Powered](https://img.shields.io/badge/AI-Gemini-blue?logo=google)](https://aistudio.google.com)
 [![React](https://img.shields.io/badge/Frontend-React%20%2B%20Vite-61dafb?logo=react)](https://vitejs.dev)
 
 ---
@@ -13,10 +13,10 @@
 Wayfarer AI goes beyond static itinerary planners. It's an **adaptive intelligence engine** that:
 
 1. 🧠 **Generates** a hyper-personalized itinerary using Gemini AI
-2. 🌧️ **Detects** live weather and crowd conditions
-3. 🔄 **Replans** sections instantly when disruptions occur
+2. 🌧️ **Fetches** the live weather forecast for your destination
+3. 🔄 **Replans** part of the trip when a simulated disruption occurs
 4. 💡 **Explains** every decision with transparent AI reasoning
-5. 📊 **Shows** real-time crowd intelligence per venue
+5. 📊 **Shows** sample crowd levels per venue
 6. ⭐ **Scores** your trip with an AI-computed Vibe Score
 
 ---
@@ -28,10 +28,12 @@ Wayfarer AI goes beyond static itinerary planners. It's an **adaptive intelligen
 **What happens:**
 1. AI generates a beautiful day-by-day itinerary
 2. Live weather fetched automatically
-3. After 12 seconds → "Rain alert detected" (82% probability)
+3. After 12 seconds, a simulated rain alert appears (82% probability)
 4. AI replans Day 1 — swaps outdoor venues for covered alternatives
 5. Explains WHY each change was made
-6. Crowd intelligence shows live density at popular spots
+6. The crowd panel shows sample density at popular spots
+
+> The rain, crowd and transit alerts are scripted for the demo. Only the initial weather forecast is live.
 
 ---
 
@@ -42,7 +44,7 @@ Wayfarer AI goes beyond static itinerary planners. It's an **adaptive intelligen
 | Frontend | React 18 + Vite |
 | Animations | Framer Motion |
 | Styling | Vanilla CSS + CSS Modules |
-| AI | Google Gemini 2.0 Flash |
+| AI | Google Gemini 3.1 Flash-Lite (preview) |
 | Cloud | Firebase Hosting + Firestore |
 | Weather | Open-Meteo API (No Key Required) |
 | State | React Context + useReducer |
